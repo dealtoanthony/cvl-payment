@@ -1,0 +1,9 @@
+{
+  "name": "cvl/payment-server",
+  "description": "Centre Ville Livraison - Serveur de paiement Mollie",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  }
+}
